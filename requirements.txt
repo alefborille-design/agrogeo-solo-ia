@@ -1,0 +1,13 @@
+streamlit>=1.37
+pandas>=2.2
+openpyxl>=3.1
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.8
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.6
+pyogrio>=0.8
+pykrige>=1.7
+rasterio>=1.3
